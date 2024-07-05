@@ -1,0 +1,1 @@
+![Shift manager index page](https://i.imgur.com/dJa3QW0.png)
