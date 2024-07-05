@@ -1,0 +1,1 @@
+[How does the service work](https://github.com/goretsky-integration/unprinted-receipts/wiki/How-does-the-service-work)
